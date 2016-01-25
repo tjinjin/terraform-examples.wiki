@@ -13,3 +13,6 @@
 3. At console, add 'b' security group on the instance
 4. terraform apply
 
+Security groupを削除するために、一旦インスタンスが削除されてしまう。
+
+
