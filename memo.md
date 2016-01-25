@@ -1,5 +1,6 @@
-### terraform memo
-#### upgrade/downgrade instance types(v0.6.8)
+## terraform memo
+### v0.6.8
+#### upgrade/downgrade instance types
 1. create a instance(eg. t2.micro)
 2. terraform apply
 3. edit the instance type(eg. t2.nano)
